@@ -276,3 +276,22 @@ While the current architecture is designed for fast local execution and clear en
 * **Keep local state ignored:** Ensure virtual environments (`venv/`, `.venv/`), `node_modules/`, `backend/auditiq.db`, and `backend/rag/chroma_db/` remain in `.gitignore` so local artifacts and generated indexes do not bloat the repository.
 
 <img width="1600" height="789" alt="image" src="https://github.com/user-attachments/assets/7e2ea6dd-a99e-46dd-bfb5-79c628512f1a" />
+<img width="1600" height="796" alt="image" src="https://github.com/user-attachments/assets/72f35532-1508-4752-9095-e9e373001d9c" />
+<img width="1600" height="795" alt="image" src="https://github.com/user-attachments/assets/b8c5ced6-dfbf-4e20-9b83-faa51e43ac69" />
+<img width="1600" height="792" alt="image" src="https://github.com/user-attachments/assets/76d2a8a5-27a2-475a-9e13-ee87f09848d3" />
+<img width="1600" height="787" alt="image" src="https://github.com/user-attachments/assets/4b3667a3-6d2b-4746-8a9e-ce19a1ff9e71" />
+<img width="1600" height="793" alt="image" src="https://github.com/user-attachments/assets/55a534ca-4eda-4869-afde-a3c96d25bfd3" />
+<img width="1600" height="796" alt="image" src="https://github.com/user-attachments/assets/e8f6135a-9d22-4aaa-8f15-bf18cf85d02f" />
+<img width="1600" height="800" alt="image" src="https://github.com/user-attachments/assets/0dc350b1-a641-4296-867d-30fb27c96b6d" />
+<img width="1600" height="799" alt="image" src="https://github.com/user-attachments/assets/43070901-ca01-4c3e-8dbc-2db1d1729de5" />
+<img width="1600" height="794" alt="image" src="https://github.com/user-attachments/assets/a75e4702-33c1-4ff5-b5bc-3988600e5845" />
+<img width="1600" height="792" alt="image" src="https://github.com/user-attachments/assets/f1050ce3-8b56-4067-879f-60357db0b283" />
+<img width="1600" height="795" alt="image" src="https://github.com/user-attachments/assets/788cfbfe-fc95-4fcb-a306-560fe86fafe2" />
+
+
+
+
+
+
+
+
