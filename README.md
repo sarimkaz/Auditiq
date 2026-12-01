@@ -274,3 +274,5 @@ While the current architecture is designed for fast local execution and clear en
 
 * **Never commit secrets:** Keep `.env` files out of Git; use `backend/.env.example` as a template.
 * **Keep local state ignored:** Ensure virtual environments (`venv/`, `.venv/`), `node_modules/`, `backend/auditiq.db`, and `backend/rag/chroma_db/` remain in `.gitignore` so local artifacts and generated indexes do not bloat the repository.
+
+<img width="1600" height="789" alt="image" src="https://github.com/user-attachments/assets/7e2ea6dd-a99e-46dd-bfb5-79c628512f1a" />
