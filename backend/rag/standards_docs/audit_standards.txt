@@ -1,0 +1,11 @@
+INTERNATIONAL STANDARD ON AUDITING (ISA) 240: THE AUDITOR'S RESPONSIBILITIES RELATING TO FRAUD IN AN AUDIT OF FINANCIAL STATEMENTS
+- The auditor is responsible for obtaining reasonable assurance that the financial statements as a whole are free from material misstatement, whether caused by fraud or error.
+- Key Risk Indicators: Duplicate invoices, threshold splitting to bypass authorization limits, unrecorded liabilities, unauthorized payments on weekends or public holidays, and transactions with ghost or unverified vendors.
+
+INTERNATIONAL STANDARD ON AUDITING (ISA) 315: IDENTIFYING AND ASSESSING THE RISKS OF MATERIAL MISSTATEMENT
+- The auditor shall identify and assess the risks of material misstatement at the financial statement and assertion levels for classes of transactions, account balances, and disclosures.
+- Internal control evaluation requires verifying Purchase Orders (POs) and formal approval thresholds for vendor payments.
+
+COMPANIES (AUDITOR'S REPORT) ORDER, 2020 (CARO 2020) - INDIA
+- Clause (xi): Whether any fraud by the company or any fraud on the company has been noticed or reported during the year; if so, the nature and the amount involved is to be indicated.
+- Requirement for tracking unverified Goods Received Notes (GRN), missing POs, and non-GST compliant vendor transactions.
